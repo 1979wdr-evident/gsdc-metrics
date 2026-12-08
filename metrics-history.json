@@ -1395,5 +1395,16 @@
     "New_Value": "3",
     "Data_Type": "Count",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:34:47.835Z",
+    "Submitter": "NB",
+    "Metric_ID": "SA2_Sector_Roundtables",
+    "Metric_Name": "Active Sector Roundtables (count)",
+    "Pillar_Category": "Strategic Addition 2",
+    "Update_Type": "Current_Actual",
+    "New_Value": "3",
+    "Data_Type": "Count",
+    "Notes": ""
   }
 ]
