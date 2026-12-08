@@ -1208,5 +1208,16 @@
     "New_Value": "50",
     "Data_Type": "Percentage",
     "Notes": "Based on status as of 11/30/26 post Midterm election and new staff hires."
+  },
+  {
+    "Timestamp": "2026-12-08T22:19:26.953Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Priority_Projects",
+    "Metric_Name": "Priority Infrastructure Projects Tracked (count)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Baseline",
+    "New_Value": "1",
+    "Data_Type": "Count",
+    "Notes": "5th Ave Live - Bonding Bill St Cloud"
   }
 ]
