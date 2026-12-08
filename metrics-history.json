@@ -1384,5 +1384,16 @@
     "New_Value": "50",
     "Data_Type": "Percentage",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:33:25.493Z",
+    "Submitter": "NB",
+    "Metric_ID": "SA1_Cross_Jurisdiction",
+    "Metric_Name": "Cross-jurisdiction Projects Initiated (count)",
+    "Pillar_Category": "Strategic Addition 1",
+    "Update_Type": "Current_Actual",
+    "New_Value": "3",
+    "Data_Type": "Count",
+    "Notes": ""
   }
 ]
