@@ -1263,5 +1263,16 @@
     "New_Value": "6400000",
     "Data_Type": "Dollar",
     "Notes": "$6.4M bonding bill secured for 5th Ave and Riverwalk Connectivity to SCSU, supported with EIA."
+  },
+  {
+    "Timestamp": "2026-12-08T22:24:09.763Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Infrastructure_Funding",
+    "Metric_Name": "Infrastructure Funding Secured ($)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Current_Actual",
+    "New_Value": "6400000",
+    "Data_Type": "Dollar",
+    "Notes": "$6.4M bonding bill secured for 5th Ave and Riverwalk Connectivity to SCSU, supported with EIA."
   }
 ]
