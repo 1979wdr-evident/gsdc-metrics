@@ -1285,5 +1285,16 @@
     "New_Value": "0",
     "Data_Type": "Dollar",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:24:54.027Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Infrastructure_Funding",
+    "Metric_Name": "Infrastructure Funding Secured ($)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Baseline",
+    "New_Value": "0",
+    "Data_Type": "Dollar",
+    "Notes": ""
   }
 ]
