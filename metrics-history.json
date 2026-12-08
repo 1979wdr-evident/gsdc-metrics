@@ -1329,5 +1329,16 @@
     "New_Value": "21",
     "Data_Type": "Percentage",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:29:39.294Z",
+    "Submitter": "NB",
+    "Metric_ID": "P2_Capital_Workshops",
+    "Metric_Name": "Capital Access Workshops (count)",
+    "Pillar_Category": "Pillar 2",
+    "Update_Type": "Current_Actual",
+    "New_Value": "4",
+    "Data_Type": "Count",
+    "Notes": "Huntington + JPM"
   }
 ]
