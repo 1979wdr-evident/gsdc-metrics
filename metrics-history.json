@@ -1142,5 +1142,16 @@
     "New_Value": "70",
     "Data_Type": "Percentage",
     "Notes": "Based on completed roundtables in 2026."
+  },
+  {
+    "Timestamp": "2026-12-08T22:12:15.838Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Civic_Onboarding",
+    "Metric_Name": "Civic Leaders Onboarded Within 60 Days (%)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Current_Actual",
+    "New_Value": "50",
+    "Data_Type": "Percentage",
+    "Notes": "Based on 11/30/26 status post-Mid Term election + new municipal staff. "
   }
 ]
