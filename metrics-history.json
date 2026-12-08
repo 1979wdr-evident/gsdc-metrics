@@ -1252,5 +1252,16 @@
     "New_Value": "1",
     "Data_Type": "Count",
     "Notes": "5th Ave Live - Bonding Bill St Cloud"
+  },
+  {
+    "Timestamp": "2026-12-08T22:23:23.351Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Infrastructure_Funding",
+    "Metric_Name": "Infrastructure Funding Secured ($)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Baseline",
+    "New_Value": "6400000",
+    "Data_Type": "Dollar",
+    "Notes": "$6.4M bonding bill secured for 5th Ave and Riverwalk Connectivity to SCSU, supported with EIA."
   }
 ]
