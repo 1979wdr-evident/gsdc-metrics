@@ -1296,5 +1296,16 @@
     "New_Value": "0",
     "Data_Type": "Dollar",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:27:33.518Z",
+    "Submitter": "NB",
+    "Metric_ID": "P2_BRE_Briefings",
+    "Metric_Name": "BRE Briefing Sheets Produced (count)",
+    "Pillar_Category": "Pillar 2",
+    "Update_Type": "Growth_Rate",
+    "New_Value": "6",
+    "Data_Type": "Count",
+    "Notes": ""
   }
 ]
