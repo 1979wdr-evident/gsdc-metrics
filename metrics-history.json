@@ -1362,5 +1362,16 @@
     "New_Value": "10",
     "Data_Type": "Percentage",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:31:39.278Z",
+    "Submitter": "NB",
+    "Metric_ID": "P3_Dashboard_Engagement",
+    "Metric_Name": "Dashboard Engagement Growth (%)",
+    "Pillar_Category": "Pillar 3",
+    "Update_Type": "Baseline",
+    "New_Value": "0",
+    "Data_Type": "Percentage",
+    "Notes": ""
   }
 ]
