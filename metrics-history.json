@@ -1406,5 +1406,16 @@
     "New_Value": "3",
     "Data_Type": "Count",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:37:09.787Z",
+    "Submitter": "NB",
+    "Metric_ID": "SA4_Infrastructure_Alignment",
+    "Metric_Name": "Infrastructure-Housing Alignment Growth (%)",
+    "Pillar_Category": "Strategic Addition 4",
+    "Update_Type": "Current_Actual",
+    "New_Value": "5",
+    "Data_Type": "Percentage",
+    "Notes": ""
   }
 ]
