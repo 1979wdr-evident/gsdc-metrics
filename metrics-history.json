@@ -1241,5 +1241,16 @@
     "New_Value": "1",
     "Data_Type": "Count",
     "Notes": "5th Ave Live - Bonding Bill St Cloud"
+  },
+  {
+    "Timestamp": "2026-12-08T22:20:40.776Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Priority_Projects",
+    "Metric_Name": "Priority Infrastructure Projects Tracked (count)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Current_Actual",
+    "New_Value": "1",
+    "Data_Type": "Count",
+    "Notes": "5th Ave Live - Bonding Bill St Cloud"
   }
 ]
