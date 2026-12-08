@@ -1131,5 +1131,16 @@
     "New_Value": "130",
     "Data_Type": "Count",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:11:01.502Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Roundtable_Attendance",
+    "Metric_Name": "Roundtable Attendance Rate (%)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Current_Actual",
+    "New_Value": "70",
+    "Data_Type": "Percentage",
+    "Notes": "Based on completed roundtables in 2026."
   }
 ]
