@@ -1197,5 +1197,16 @@
     "New_Value": "50",
     "Data_Type": "Percentage",
     "Notes": "Based on status as of 11/30/26 post Midterm election and new staff hires."
+  },
+  {
+    "Timestamp": "2026-12-08T22:18:06.445Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Civic_Onboarding",
+    "Metric_Name": "Civic Leaders Onboarded Within 60 Days (%)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Current_Actual",
+    "New_Value": "50",
+    "Data_Type": "Percentage",
+    "Notes": "Based on status as of 11/30/26 post Midterm election and new staff hires."
   }
 ]
