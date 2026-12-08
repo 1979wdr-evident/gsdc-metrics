@@ -1340,5 +1340,16 @@
     "New_Value": "4",
     "Data_Type": "Count",
     "Notes": "Huntington + JPM"
+  },
+  {
+    "Timestamp": "2026-12-08T22:30:23.394Z",
+    "Submitter": "NB",
+    "Metric_ID": "P2_Startups_Growth",
+    "Metric_Name": "Startups Supported Growth (%)",
+    "Pillar_Category": "Pillar 2",
+    "Update_Type": "Baseline",
+    "New_Value": "0",
+    "Data_Type": "Percentage",
+    "Notes": ""
   }
 ]
