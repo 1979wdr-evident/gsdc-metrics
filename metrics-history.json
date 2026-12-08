@@ -1307,5 +1307,16 @@
     "New_Value": "6",
     "Data_Type": "Count",
     "Notes": ""
+  },
+  {
+    "Timestamp": "2026-12-08T22:28:36.746Z",
+    "Submitter": "NB",
+    "Metric_ID": "P2_Startups_Growth",
+    "Metric_Name": "Startups Supported Growth (%)",
+    "Pillar_Category": "Pillar 2",
+    "Update_Type": "Baseline",
+    "New_Value": "21",
+    "Data_Type": "Percentage",
+    "Notes": ""
   }
 ]
