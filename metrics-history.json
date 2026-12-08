@@ -1164,5 +1164,16 @@
     "New_Value": "50",
     "Data_Type": "Percentage",
     "Notes": "Based on status as of 11/30/26 post Midterm election and new staff hires. "
+  },
+  {
+    "Timestamp": "2026-12-08T22:15:55.917Z",
+    "Submitter": "NB",
+    "Metric_ID": "P1_Cross_Jurisdictional",
+    "Metric_Name": "Infrastructure Projects with Cross-jurisdictional Support (%)",
+    "Pillar_Category": "Pillar 1",
+    "Update_Type": "Current_Actual",
+    "New_Value": "10",
+    "Data_Type": "Percentage",
+    "Notes": "Based on 2026 EOY stats, including 3 current projects. "
   }
 ]
